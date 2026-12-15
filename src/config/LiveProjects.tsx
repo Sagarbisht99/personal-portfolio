@@ -209,4 +209,5 @@ export const liveProjects: LiveProject[] = [
   { domain: 'taxhabit.in', url: 'https://taxhabit.in' },
   { domain: 'startupca.online', url: 'https://startupca.online' },
   { domain: 'inc91.com', url: 'https://inc91.com' },
+  { domain: 'carajeevkapoor.com', url: 'https://www.carajeevkapoor.com' },
 ];
