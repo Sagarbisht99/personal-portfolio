@@ -210,4 +210,5 @@ export const liveProjects: LiveProject[] = [
   { domain: 'startupca.online', url: 'https://startupca.online' },
   { domain: 'inc91.com', url: 'https://inc91.com' },
   { domain: 'carajeevkapoor.com', url: 'https://www.carajeevkapoor.com' },
+  { domain: 'websetu.live', url: 'https://websetu.live' },
 ];
